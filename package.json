@@ -29,8 +29,7 @@
     "node": ">=16"
   },
   "publishConfig": {
-    "access": "public",
-    "tag": "alpha"
+    "access": "public"
   },
   "scripts": {
     "lint": "eslint --ignore-path .gitignore .",
