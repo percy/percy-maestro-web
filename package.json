@@ -1,7 +1,7 @@
 {
   "name": "@percy/maestro-web",
   "description": "Percy SDK for the Maestro framework — visual testing for Maestro web flows",
-  "version": "0.1.0-alpha.0",
+  "version": "0.1.0-alpha.1",
   "license": "MIT",
   "author": "Perceptual Inc.",
   "repository": {
@@ -29,8 +29,7 @@
     "node": ">=16"
   },
   "publishConfig": {
-    "access": "public",
-    "tag": "alpha"
+    "access": "public"
   },
   "scripts": {
     "lint": "eslint --ignore-path .gitignore .",
